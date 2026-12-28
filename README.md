@@ -9,12 +9,16 @@
 
 라이다를 단 TurtleBot3가 **절차적으로 생성된 미로를 사람의 조작 없이 완전탐색하며 지도를 만들고(SLAM)**, 완성된 지도 위에서 **임의의 목표 지점까지 자율주행(Nav2)** 하는 시뮬레이션 프로젝트입니다.
 
-<!-- TODO: 데모 GIF 추가 (매핑 과정 / Nav2 주행 과정). 예: docs/mapping.gif, docs/navigation.gif -->
-<!--
-| SLAM 매핑 (자율 완전탐색) | Nav2 자율주행 |
-| :---: | :---: |
-| ![mapping](docs/mapping.gif) | ![navigation](docs/navigation.gif) |
--->
+## 🎬 자율주행 데모
+
+왼쪽: Gazebo 시뮬레이션, 오른쪽: RViz (SLAM으로 만든 지도 위에서 경로 계획·주행), 2배속
+
+시작점에서 출구까지 복구 동작(Recoveries) 0회로 도착
+
+
+
+https://github.com/user-attachments/assets/8627fb17-1cd8-4abf-947c-ab5fbd62141e
+
 
 ---
 
